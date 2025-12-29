@@ -1,0 +1,11 @@
+#NoteItemContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 2px groove white;
+}
+
+#NoteItemTitle {
+    font-weight: bold;
+    font-size: larger;
+}
