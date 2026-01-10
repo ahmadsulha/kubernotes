@@ -5,7 +5,7 @@ function NoteList() {
 
     return (
         <>
-            { items.map((_, i) => (<NoteItem></NoteItem>))}
+            { items.map((_, _i) => (<NoteItem></NoteItem>))}
         </>
     );
 }
