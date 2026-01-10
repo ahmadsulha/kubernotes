@@ -1,0 +1,14 @@
+#NoteItemContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-top: 0.125rem groove white;
+    border-radius: 1.25rem;
+    padding: 1.25rem;
+    box-sizing: border-box;
+}
+
+#NoteItemTitle {
+    font-weight: bold;
+    font-size: larger;
+}
