@@ -2,7 +2,10 @@
     display: flex;
     flex-direction: column;
     width: 100%;
-    border: 2px groove white;
+    border-top: 0.125rem groove white;
+    border-radius: 1.25rem;
+    padding: 1.25rem;
+    box-sizing: border-box;
 }
 
 #NoteItemTitle {
